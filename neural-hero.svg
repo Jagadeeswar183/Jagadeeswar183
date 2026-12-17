@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-label="Animated neural network — AI & ML">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#111630"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="grad1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6C5CE7"/>
+      <stop offset="1" stop-color="#00CEC9"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style><![CDATA[
+      @keyframes pulseA { 0%,100% { transform: scale(1); opacity: .8; } 50% { transform: scale(1.35); opacity: 1; } }
+      @keyframes flow { to { stroke-dashoffset: -96; } }
+      @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+      .node { transform-box: fill-box; transform-origin: center; animation: pulseA 2.6s ease-in-out infinite; }
+      .d1 { animation-delay: 0s; } .d2 { animation-delay: .4s; } .d3 { animation-delay: .8s; }
+      .d4 { animation-delay: 1.2s; } .d5 { animation-delay: 1.6s; } .d6 { animation-delay: 2s; }
+      .edge { stroke: url(#grad1); stroke-width: 1.1; fill: none; opacity: .32;
+              stroke-dasharray: 5 11; animation: flow 3s linear infinite; }
+      .e2 { animation-duration: 3.6s; } .e3 { animation-duration: 4.2s; }
+      .lbl { font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; }
+    ]]></style>
+  </defs>
+
+  <rect x="1" y="1" width="638" height="318" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- hex grid accents -->
+  <g stroke="#1d2436" stroke-width="1" fill="none" opacity="0.7">
+    <path d="M560 40 l14 8 v16 l-14 8 -14 -8 v-16 z"/>
+    <path d="M90 285 l14 8 v16 l-14 8 -14 -8 v-16 z" opacity="0"/>
+    <path d="M40 50 l13 7.5 v15 l-13 7.5 -13 -7.5 v-15 z"/>
+    <path d="M600 270 l13 7.5 v15 l-13 7.5 -13 -7.5 v-15 z"/>
+    <path d="M330 33 l13 7.5 v15 l-13 7.5 -13 -7.5 v-15 z"/>
+    <path d="M330 280 l13 7.5 v15 l-13 7.5 -13 -7.5 v-15 z"/>
+  </g>
+
+  <!-- edges: layer1 -> layer2 -->
+  <g>
+    <line class="edge" x1="104" y1="88"  x2="226" y2="72"/>
+    <line class="edge e2" x1="104" y1="88"  x2="226" y2="116"/>
+    <line class="edge e3" x1="104" y1="88"  x2="226" y2="160"/>
+    <line class="edge" x1="104" y1="138" x2="226" y2="72"/>
+    <line class="edge e2" x1="104" y1="138" x2="226" y2="116"/>
+    <line class="edge e3" x1="104" y1="138" x2="226" y2="160"/>
+    <line class="edge" x1="104" y1="138" x2="226" y2="204"/>
+    <line class="edge e2" x1="104" y1="188" x2="226" y2="116"/>
+    <line class="edge e3" x1="104" y1="188" x2="226" y2="160"/>
+    <line class="edge" x1="104" y1="188" x2="226" y2="204"/>
+    <line class="edge e2" x1="104" y1="188" x2="226" y2="248"/>
+    <line class="edge e3" x1="104" y1="238" x2="226" y2="204"/>
+    <line class="edge" x1="104" y1="238" x2="226" y2="248"/>
+    <line class="edge e2" x1="104" y1="238" x2="226" y2="160"/>
+  </g>
+  <!-- edges: layer2 -> layer3 -->
+  <g>
+    <line class="edge e3" x1="254" y1="72"  x2="376" y2="98"/>
+    <line class="edge" x1="254" y1="72"  x2="376" y2="142"/>
+    <line class="edge e2" x1="254" y1="116" x2="376" y2="98"/>
+    <line class="edge e3" x1="254" y1="116" x2="376" y2="142"/>
+    <line class="edge" x1="254" y1="116" x2="376" y2="186"/>
+    <line class="edge e2" x1="254" y1="160" x2="376" y2="142"/>
+    <line class="edge" x1="254" y1="160" x2="376" y2="186"/>
+    <line class="edge e3" x1="254" y1="160" x2="376" y2="230"/>
+    <line class="edge" x1="254" y1="204" x2="376" y2="186"/>
+    <line class="edge e2" x1="254" y1="204" x2="376" y2="230"/>
+    <line class="edge e3" x1="254" y1="248" x2="376" y2="230"/>
+    <line class="edge" x1="254" y1="248" x2="376" y2="186"/>
+  </g>
+  <!-- edges: layer3 -> layer4 -->
+  <g>
+    <line class="edge" x1="404" y1="98"  x2="526" y2="128"/>
+    <line class="edge e2" x1="404" y1="98"  x2="526" y2="178"/>
+    <line class="edge e3" x1="404" y1="142" x2="526" y2="128"/>
+    <line class="edge" x1="404" y1="142" x2="526" y2="178"/>
+    <line class="edge e2" x1="404" y1="186" x2="526" y2="128"/>
+    <line class="edge e3" x1="404" y1="186" x2="526" y2="178"/>
+    <line class="edge" x1="404" y1="230" x2="526" y2="178"/>
+    <line class="edge e2" x1="404" y1="230" x2="526" y2="128"/>
+  </g>
+
+  <!-- layer 1 nodes -->
+  <g filter="url(#glow)">
+    <circle class="node d1" cx="90" cy="88"  r="10" fill="#6C5CE7"/>
+    <circle class="node d3" cx="90" cy="138" r="10" fill="#6C5CE7"/>
+    <circle class="node d5" cx="90" cy="188" r="10" fill="#6C5CE7"/>
+    <circle class="node d2" cx="90" cy="238" r="10" fill="#6C5CE7"/>
+  </g>
+  <!-- layer 2 nodes -->
+  <g filter="url(#glow)">
+    <circle class="node d2" cx="240" cy="72"  r="10" fill="#7D6FF7"/>
+    <circle class="node d4" cx="240" cy="116" r="10" fill="#7D6FF7"/>
+    <circle class="node d6" cx="240" cy="160" r="10" fill="#7D6FF7"/>
+    <circle class="node d1" cx="240" cy="204" r="10" fill="#7D6FF7"/>
+    <circle class="node d3" cx="240" cy="248" r="10" fill="#7D6FF7"/>
+  </g>
+  <!-- layer 3 nodes -->
+  <g filter="url(#glow)">
+    <circle class="node d5" cx="390" cy="98"  r="10" fill="#00CEC9"/>
+    <circle class="node d2" cx="390" cy="142" r="10" fill="#00CEC9"/>
+    <circle class="node d6" cx="390" cy="186" r="10" fill="#00CEC9"/>
+    <circle class="node d4" cx="390" cy="230" r="10" fill="#00CEC9"/>
+  </g>
+  <!-- output layer -->
+  <g filter="url(#glow)">
+    <circle class="node d3" cx="540" cy="128" r="12" fill="#0984e3"/>
+    <circle class="node d6" cx="540" cy="178" r="12" fill="#0984e3"/>
+  </g>
+  <text class="lbl" x="556" y="134" font-size="13" fill="#58a6ff">AI</text>
+  <text class="lbl" x="556" y="184" font-size="13" fill="#58a6ff">ML</text>
+
+  <!-- floating labels -->
+  <g>
+    <rect x="70" y="36" width="196" height="22" rx="6" fill="#161b22" stroke="#21262d"/>
+    <text class="lbl" x="82" y="51" font-size="12.5" fill="#7ee787">while(True): learn() · build()</text>
+  </g>
+  <g>
+    <rect x="392" y="270" width="178" height="22" rx="6" fill="#161b22" stroke="#21262d"/>
+    <text class="lbl" x="404" y="285" font-size="12.5" fill="#00CEC9">AI · ML · NLP · XAI</text>
+  </g>
+  <g transform="translate(296, 26)" style="animation: floaty 3.4s ease-in-out infinite;">
+    <rect width="152" height="24" rx="12" fill="#161b22" stroke="#6C5CE7" stroke-opacity="0.6"/>
+    <text class="lbl" x="18" y="16.5" font-size="12.5" fill="#b3a6ff">jagadeeswar183.ml</text>
+    <circle cx="132" cy="12" r="5.5" fill="#6C5CE7"/>
+  </g>
+</svg>
