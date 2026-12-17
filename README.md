@@ -4,7 +4,9 @@
 
 **AI & ML Engineer · Machine Learning · Deep Learning · NLP · Explainable AI**
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="400" align="right" alt="coding" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6C5CE7&center=true&vCenter=true&width=650&lines=Training+models+that+actually+ship+%F0%9F%9A%80;Ensemble+Learning+%C2%B7+XAI+%C2%B7+NLP;From+raw+data+%E2%86%92+real-world+impact;Always+learning+something+new+%F0%9F%A7%A0" alt="Typing SVG" />
+
+<img src="neural-hero.svg" width="640" alt="AI neural network animation" />
 
 ### 💫 About Me
 
@@ -47,6 +49,14 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jagadeeswar183&theme=radical" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jagadeeswar183&theme=radical" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Jagadeeswar183&theme=radical&utcOffset=5.5" />
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jagadeeswar183/Jagadeeswar183/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jagadeeswar183/Jagadeeswar183/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/Jagadeeswar183/Jagadeeswar183/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 ---
 
