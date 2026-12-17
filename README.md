@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6C5CE7&center=true&vCenter=true&width=650&lines=Training+models+that+actually+ship+%F0%9F%9A%80;Ensemble+Learning+%C2%B7+XAI+%C2%B7+NLP;From+raw+data+%E2%86%92+real-world+impact;Always+learning+something+new+%F0%9F%A7%A0" alt="Typing SVG" />
 
-<img src="neural-hero.svg" width="640" alt="AI neural network animation" />
+<img src="https://raw.githubusercontent.com/Jagadeeswar183/Jagadeeswar183/main/neural-hero.svg" width="640" alt="AI neural network animation" />
 
 ### 💫 About Me
 
