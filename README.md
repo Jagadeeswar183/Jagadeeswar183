@@ -44,11 +44,9 @@
 <img src="https://github-readme-stats.vercel.app/api?username=Jagadeeswar183&show_icons=true&theme=radical" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagadeeswar183&layout=compact&theme=radical" />
 <img src="https://streak-stats.demolab.com?user=Jagadeeswar183&theme=radical&hide_border=true" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jagadeeswar183&theme=react-dark&hide_border=true" width="100%"/>
-
-## 🏆 Trophies
-
-<img src="https://github-profile-trophy.vercel.app/?username=Jagadeeswar183&theme=radical&no-frame=false&no-bg=false&margin-w=4" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jagadeeswar183&theme=radical" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jagadeeswar183&theme=radical" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Jagadeeswar183&theme=radical&utcOffset=5.5" />
 
 ---
 
