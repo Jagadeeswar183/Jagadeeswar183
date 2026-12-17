@@ -38,7 +38,7 @@
 
 **AI & ML:** Machine Learning · Deep Learning · Ensemble Learning · Explainable AI · NLP · Sentiment Analysis · Speech-to-Text · LLMs
 
-[![Skills](https://skillicons.dev/icons?i=python,pandas,numpy,scikitlearn,tensorflow,pytorch,opencv,matplotlib,git,github,vscode,linux,docker&perline=7)](#)
+[![Skills](https://skillicons.dev/icons?i=python,pandas,numpy,scikitlearn,git,github,vscode&perline=7)](#)
 
 ## 📊 GitHub Stats
 
